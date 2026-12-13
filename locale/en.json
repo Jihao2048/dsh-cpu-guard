@@ -1,7 +1,7 @@
 {
   "en": {
-    "name": "CPU Guard",
-    "summary": "Kills leftover DSH processes eating a CPU core",
-    "description": "Leftover DSH background processes keep running after you close them, with no window open, quietly eating a whole CPU core. This plugin finds them and cleans them up."
+    "name": "DSH CPU Guard",
+    "summary": "Stops DSH from eating your CPU",
+    "description": "A plugin that stops DSH from eating your CPU. Leftover DSH background processes keep running after you close them, with no window open, quietly eating a whole CPU core. This plugin finds them and cleans them up."
   }
 }

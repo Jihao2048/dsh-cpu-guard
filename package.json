@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": false,
   "type": "module",
-  "description": "Kills leftover DSH background processes that quietly eat a whole CPU core.",
+  "description": "A plugin that stops DSH from eating your CPU.",
   "main": "./index.js",
   "exports": {
     ".": "./index.js",

@@ -1,6 +1,6 @@
-# dsh-cpu-guard
+# DSH CPU Guard
 
-> Kills leftover DSH background processes that quietly eat a whole CPU core.
+> A plugin that stops DSH from eating your CPU.
 
 [中文说明见下](#中文说明)
 
