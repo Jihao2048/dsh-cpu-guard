@@ -1,0 +1,16 @@
+# CPU guard: one Host-side Loader row. It has no browser half and needs no
+# service; it only watches and reclaims operating-system processes.
+#
+# Install with the path to this directory:
+#   plugin_manager install_bundle <this directory>
+#
+# Every key under `config` is optional; the values shown are the defaults.
+- insert:
+    - id: cpu-guard
+      name: 'dsh-cpu-guard'
+      config:
+        enabled: true
+        intervalMs: 60000
+        kill: true
+        warnOnly: false
+        traceToFile: false

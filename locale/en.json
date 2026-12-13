@@ -1,0 +1,7 @@
+{
+  "en": {
+    "name": "CPU Guard",
+    "summary": "Reclaims CPU from stray host processes",
+    "description": "A leftover DeepSeek Harness host process (a temporary probe/web profile used for debugging) keeps polling even with no window open and pins about one core indefinitely. This plugin finds those processes periodically, reclaims them, and reports the real CPU cost of the live window's process family."
+  }
+}

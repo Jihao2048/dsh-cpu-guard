@@ -1,0 +1,5 @@
+# Normalize to LF in the repository so the checkout is identical on every OS.
+* text=auto eol=lf
+
+*.png binary
+*.jpg binary

@@ -1,0 +1,42 @@
+{
+  "name": "dsh-cpu-guard",
+  "version": "1.0.0",
+  "private": false,
+  "type": "module",
+  "description": "Reclaims CPU burned by stray DeepSeek Harness host processes (orphaned probe/web profiles that keep a polling loop spinning with no window open).",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale",
+    "icon.svg"
+  ],
+  "scripts": {
+    "test": "node test/classify.test.mjs",
+    "check": "node --check index.js && node test/classify.test.mjs"
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "plugin",
+    "cpu",
+    "performance",
+    "windows"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "os": [
+    "win32"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}
