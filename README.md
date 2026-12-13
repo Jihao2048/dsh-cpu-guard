@@ -1,6 +1,6 @@
 # dsh-cpu-guard
 
-> Reclaims CPU burned by **stray DeepSeek Harness host processes** on Windows.
+> Kills leftover DSH background processes that quietly eat a whole CPU core.
 
 [中文说明见下](#中文说明)
 

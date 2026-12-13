@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": false,
   "type": "module",
-  "description": "Reclaims CPU burned by stray DeepSeek Harness host processes (orphaned probe/web profiles that keep a polling loop spinning with no window open).",
+  "description": "Kills leftover DSH background processes that quietly eat a whole CPU core.",
   "main": "./index.js",
   "exports": {
     ".": "./index.js",

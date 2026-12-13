@@ -1,12 +1,7 @@
 {
   "zh-CN": {
     "name": "CPU 守护",
-    "summary": "回收残留宿主进程的 CPU",
-    "description": "残留的 DeepSeek Harness 宿主进程（例如临时用来调试的 probe / web 配置）即使没有打开的窗口，也会一直轮询，长期占用约一个核心。本插件会定期找出这类进程并回收，同时报告当前窗口进程族的真实 CPU 占用。"
-  },
-  "en": {
-    "name": "CPU Guard",
-    "summary": "Reclaims CPU from stray host processes",
-    "description": "A leftover DeepSeek Harness host process (a temporary probe/web profile used for debugging) keeps polling even with no window open and pins about one core indefinitely. This plugin finds those processes periodically, reclaims them, and reports the real CPU cost of the live window's process family."
+    "summary": "干掉偷偷占满一个核的 DSH 残留进程",
+    "description": "关闭后的 DSH 后台进程偶尔会赖着不走，明明没有窗口，却一直在后台偷偷吃掉一整个 CPU 核心。这个插件会把它们找出来并清理掉。"
   }
 }
